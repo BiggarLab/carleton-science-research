@@ -1,0 +1,366 @@
+{
+ "issue": 9,
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "lead": "This week's 12 publications came from seven units: Biology (3), Computer Science (2), Health Sciences (2), Physics (2), and one each from Biochemistry, Earth Sciences and Neuroscience. Biology's papers covered microplastics in crickets, a fishing closure for Permit, and connectivity and urban bird richness. Health Sciences had two medRxiv preprints on pregnancy outcomes, and the Physics nEXO paper is an arXiv preprint from a large collaboration. None of the author lists show co-authorship between Carleton units this week. The external partnerships are the hospital sites in the Neuroscience paper, the disability service practitioners in the Computer Science conference paper, and the nEXO collaboration.",
+ "units": [
+  {
+   "unit": "Biochemistry",
+   "items": [
+    {
+     "id": "W7240552764",
+     "who": [
+      [
+       "William Willmore",
+       "Biochemistry"
+      ]
+     ],
+     "who_note": "",
+     "title": "Stage-specific profiling of miRNA biogenesis and mRNP granule-associated proteins in hibernating ground squirrel livers",
+     "url": "https://doi.org/10.1016/j.cryobiol.2026.105910",
+     "venue": "Cryobiology",
+     "date": "2026-11-28",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "Researchers measured levels of proteins involved in microRNA processing and in stress granule and P-body formation in the livers of thirteen-lined ground squirrels at five stages of the hibernation cycle. Protein levels changed at every stage, with key stress granule proteins lower during torpor and key P-body proteins higher during arousal, which gives a baseline for later work on how gene activity is controlled during hibernation."
+    }
+   ]
+  },
+  {
+   "unit": "Biology",
+   "items": [
+    {
+     "id": "W7240254603",
+     "who": [
+      [
+       "Steven Cooke",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Using acoustic telemetry to assess spatiotemporal boundaries of a seasonal fishing closure for a marine gamefish",
+     "url": "https://doi.org/10.1139/cjfas-2026-0125",
+     "venue": "Canadian Journal of Fisheries and Aquatic Sciences",
+     "date": "2026-11-27",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "The authors used acoustic telemetry to check whether the Western Dry Rocks seasonal fishing closure in the Florida Keys matches where Permit actually spend time during spawning. Core use areas overlapped more than 90% of the closure during spawning, and fish were present in March as well, which suggests March may also need protection."
+    },
+    {
+     "id": "W7239885780",
+     "who": [
+      [
+       "Lenore Fahrig",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Structural connectivity measures predict urban bird richness better than functional connectivity measures, even after controlling for habitat amount",
+     "url": "https://doi.org/10.1007/s10980-026-02498-6",
+     "venue": "Landscape Ecology",
+     "date": "2026-11-26",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "Using 148,899 eBird checklists from 18 Canadian cities, the authors tested which landscape connectivity measures best predict urban bird species richness once the amount of habitat is accounted for. Connectivity added little explanatory power overall, but simple structural measures of greenspace aggregation and cohesion did better than the more complex graph-based, potential and functional measures, which supports using simple measures in urban conservation planning."
+    },
+    {
+     "id": "W7239354456",
+     "who": [
+      [
+       "Heath MacMillan",
+       "Biology"
+      ],
+      [
+       "Sue Bertram",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Factors shaping microplastic retention and reingestion in a model insect",
+     "url": "https://doi.org/10.1016/j.jinsphys.2026.105096",
+     "venue": "Journal of Insect Physiology",
+     "date": "2026-11-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This study tracked how long polyethylene microplastic particles stay in crickets, using different particle sizes, concentrations and exposure times. Particles were retained for more than seven days at the lowest exposure and more than 20 days at higher exposure, and feeding, surface adhesion and contact with contaminated feces extended retention, so insects may pass plastics to their predators for longer than expected."
+    }
+   ]
+  },
+  {
+   "unit": "Computer Science",
+   "items": [
+    {
+     "id": "W7240925490",
+     "who": [
+      [
+       "Anil Maheshwari",
+       "Computer Science"
+      ],
+      [
+       "Michiel Smid",
+       "Computer Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "Polychromatic coloring of tuples in hypergraphs",
+     "url": "https://doi.org/10.20382/jocg.v17i1a12",
+     "venue": "Journal of computational geometry",
+     "date": "2026-11-29",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This is a mathematics paper on colouring groups of points (tuples) so that any region of a given type, such as a disk or rectangle, that contains enough points also contains every colour. The authors prove upper bounds on how many points are needed for several kinds of regions and hypergraphs, and they also relate tuple colouring to ordinary vertex colouring."
+    },
+    {
+     "id": "W7239794441",
+     "who": [
+      [
+       "Majid Komeili",
+       "Computer Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "Disability Assessment and Prediction of Academic Accommodations for Students in Post-Secondary Education",
+     "url": "https://doi.org/10.1109/smc63593.2026.11788387",
+     "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+     "date": "2026-10-01",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This team, working with disability service practitioners, built a chatbot that collects questionnaire answers and follow-up text from students, and tested AI models that assess functional limitations and recommend academic accommodations. Text responses captured nuanced limitations in a way that matched human assessment practice, and explanations generated by large language models were used to make the recommendations more consistent and transparent."
+    }
+   ]
+  },
+  {
+   "unit": "Earth Sciences",
+   "items": [
+    {
+     "id": "W7240564692",
+     "who": [
+      [
+       "Hillary Maddin",
+       "Earth Sciences"
+      ]
+     ],
+     "who_note": "",
+     "title": "Ichnofossils preserved within a hollow lycopod stump from the Pennsylvanian Clifton Formation, Clifton, New Brunswick, Canada",
+     "url": "https://doi.org/10.1080/10420940.2026.2755622",
+     "venue": "Ichnos/Ichnos : an international journal for plant and animal traces",
+     "date": "2026-11-28",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "The authors describe trace fossils found inside a hollow fossil lycopod tree stump from the Pennsylvanian Clifton Formation in New Brunswick. They report the first invertebrate trace fossil assemblage and the second vertebrate record from inside a lycopod of this age, which adds to what is known about life in these tree-trunk microhabitats and shows that similar sites elsewhere may have been under-studied."
+    }
+   ]
+  },
+  {
+   "unit": "Neuroscience",
+   "items": [
+    {
+     "id": "W7239841584",
+     "who": [
+      [
+       "Amedeo D'Angiulli",
+       "Neuroscience"
+      ]
+     ],
+     "who_note": "",
+     "title": "Pathway to change: Preliminary results from a comprehensive evaluation of the extensive needs service pilot program in Ontario, Canada",
+     "url": "https://doi.org/10.1093/pch/pxag119.017",
+     "venue": "Paediatrics & Child Health",
+     "date": "2026-11-25",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This is a preliminary evaluation of the Extensive Needs Service, a wrap-around care pilot for children and youth with complex needs at three Ontario children's hospitals. In paired data from families, family distress dropped significantly from baseline to six months, and child adaptive skills and externalizing symptoms improved, but quality of life and internalizing problems did not change significantly, so longer follow-up is needed."
+    }
+   ]
+  },
+  {
+   "unit": "Physics",
+   "items": [
+    {
+     "id": "W7240101374",
+     "who": [
+      [
+       "Emily Heath",
+       "Physics"
+      ]
+     ],
+     "who_note": "",
+     "title": "Evaluating Patient Motion in Spine SBRT: Implications of Less Rigid Immobilization",
+     "url": "https://doi.org/10.1016/j.adro.2026.102269",
+     "venue": "Advances in Radiation Oncology",
+     "date": "2026-11-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The authors analyzed patient movement during spine stereotactic body radiotherapy (SBRT) to see whether less rigid immobilization could work as well as the near-rigid BodyFIX system. Start-to-end displacement over roughly 10-minute intervals was equivalent to BodyFIX with wrap, so the authors conclude less rigid options may be appropriate if image guidance and repositioning happen about every 10 minutes."
+    }
+   ]
+  }
+ ],
+ "innovation": {
+  "opportunities": [
+   {
+    "tier": "act",
+    "id": "W7239885780",
+    "heading": "Simple greenspace metrics tested against bird richness in 18 cities",
+    "what": "Ten connectivity metrics were compared against urban bird richness in 18 Canadian cities. Simple structural metrics of greenspace aggregation and cohesion outperformed graph, potential and functional metrics. Connectivity added little beyond habitat amount.",
+    "market_fit": "Municipal planners and ecology consultancies could use the simple metrics for low-cost screening of greenspace plans. These buyers already pay for connectivity analysis.",
+    "partners": [
+     {
+      "name": "Stantec",
+      "location": "Canada (Ottawa project work)",
+      "why": "Sells biodiversity and nature-based planning services. Active in Ottawa development environmental reviews."
+     }
+    ],
+    "next_step": "Fahrig to approach Stantec's Ottawa environmental services team about an NSERC Alliance or Mitacs Accelerate project on screening metrics. Flag McGill: first author Habrich is there, so check co-ownership of any outputs.",
+    "licensing_note": "Partnership. No patent or code identified. This is a know-how play, not a licence.",
+    "checks": {
+     "market": true,
+     "partner": true,
+     "carleton_role": true,
+     "evidence": true
+    },
+    "evidence": {
+     "market": "Municipal planning departments and ecology consultancies already buy connectivity analysis for urban greenspace planning.",
+     "partner": "Stantec sells biodiversity and ecology consulting, has Ottawa project work, and is active in 2026.",
+     "carleton_role": "Fahrig (Carleton) is last author. First author Habrich is at McGill.",
+     "evidence": "148,899 eBird checklists across 18 Canadian cities; models explain 30 to 33% of deviance."
+    }
+   },
+   {
+    "tier": "act",
+    "id": "W7240101374",
+    "heading": "Spine SBRT motion data support less rigid immobilization",
+    "what": "Intrafraction motion was compared for BodyFIX without wrap, a U-frame mask and BodyFIX with wrap. The less rigid systems matched BodyFIX with wrap on start-to-end displacement. This held if image guidance repeats about every 10 minutes.",
+    "market_fit": "Radiotherapy centres buy immobilization systems for spine SBRT. Vendors such as Elekta and CQ Medical could use the margin data to position lighter or faster setups.",
+    "partners": [
+     {
+      "name": "Elekta",
+      "location": "Stockholm, Sweden",
+      "why": "Makes the BodyFIX comparator. Active, with 2026 radiotherapy product announcements."
+     },
+     {
+      "name": "CQ Medical (formerly CIVCO Radiotherapy)",
+      "location": "Iowa and Pennsylvania, USA",
+      "why": "Sells Body Pro-Lok SBRT immobilization. Exhibited a new portfolio at AAPM 2024."
+     }
+    ],
+    "next_step": "Emily Heath to contact Elekta or CQ Medical about a sponsored immobilization study under NSERC Alliance or Mitacs Accelerate. Flag co-owner Vandervoort at University of Ottawa; confirm the clinical site and data ownership first.",
+    "licensing_note": "Partnership. Published clinical analysis with no device or code. A vendor-sponsored validation study fits better than a licence.",
+    "checks": {
+     "market": true,
+     "partner": true,
+     "carleton_role": true,
+     "evidence": true
+    },
+    "evidence": {
+     "market": "Radiotherapy centres running spine SBRT already buy immobilization systems such as BodyFIX and Body Pro-Lok.",
+     "partner": "Elekta (makes BodyFIX) is active, with press releases through November 2026. CQ Medical sells SBRT immobilization.",
+     "carleton_role": "Shiha (Carleton) is first author. Last author Vandervoort is at University of Ottawa.",
+     "evidence": "Motion data from 222, 114 and 163 intervals across three immobilization groups; margins calculated."
+    }
+   }
+  ],
+  "near_misses": [
+   {
+    "id": "W7240254603",
+    "title": "Using acoustic telemetry to assess spatiotemporal boundaries of a seasonal fishing closure for a marine gamefish",
+    "why": "evidence: Single species at a single site. No new method or performance metric reported",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Fisheries management agencies and telemetry equipment buyers already spend on closure evaluation."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Innovasea (Bedford, NS) and Kintama (Nanaimo, BC) are active in acoustic telemetry."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "Robichaud is first author and Brownscombe is last author, both Carleton."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Single species at a single site. No new method or performance metric reported."
+     }
+    },
+    "would_change": "Telemetry analysis method tested across several species or sites with reported performance."
+   },
+   {
+    "id": "W7239794441",
+    "title": "Disability Assessment and Prediction of Academic Accommodations for Students in Post-Secondary Education",
+    "why": "evidence: Abstract reports no accuracy or agreement figures. It claims feasibility only",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Post-secondary disability services offices already buy accommodation platforms; Athabasca University adopted one in January 2026."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Symplicity runs Athabasca's accommodation platform. AccommodoHub sells AI accommodation software to higher education."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "Kevadiya (Carleton) is first author and Komeili (Carleton) is last author."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Abstract reports no accuracy or agreement figures. It claims feasibility only."
+     }
+    },
+    "would_change": "Reported accuracy against practitioner decisions on held-out students."
+   }
+  ],
+  "skipped": [
+   {
+    "id": "W7240552764",
+    "reason": "basic hibernation biology, western blots only"
+   },
+   {
+    "id": "W7239354456",
+    "reason": "basic exposure ecology, no product angle"
+   },
+   {
+    "id": "W7240925490",
+    "reason": "pure mathematical theory"
+   },
+   {
+    "id": "W7240564692",
+    "reason": "paleontology, no commercial angle"
+   },
+   {
+    "id": "W7239396353",
+    "reason": "small observational case-control study, no product"
+   },
+   {
+    "id": "W7239791264",
+    "reason": "observational clinical association, no product"
+   },
+   {
+    "id": "W7239841584",
+    "reason": "clinical program evaluation, Carleton middle author"
+   }
+  ],
+  "screened": "",
+  "counts": {
+   "papers": 12,
+   "large_collaborations": 1,
+   "screened": 4,
+   "skipped": 7
+  }
+ },
+ "also_title": "Preprints",
+ "also": [
+  "Kristin Connor (Health Sciences): Maternal gut microbiome-metabolome signatures implicate vitamin B12 insufficiency and one-carbon dysregulation in fetal spina bifida despite folate repletion. medRxiv, 2026-11-23.",
+  "Kristin Connor (Health Sciences): Pregnancies complicated by high maternal BMI and placental inflammation have lower placental efficiency and infant Apgar scores at preterm. medRxiv, 2026-11-24.",
+  "Simon Viel, Razvan Gornea (Physics): Simulation and Rejection of Radon Progeny Backgrounds in nEXO. arXiv, 2026-11-22."
+ ]
+}
