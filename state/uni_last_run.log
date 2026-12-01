@@ -44,12 +44,12 @@ works: 14000 read
 works: 16000 read
 works: 18000 read
 works: 20000 read
-works: 20177 Carleton outputs since 2021, 8227 Carleton-affiliated author profiles
+works: 20214 Carleton outputs since 2021, 8092 Carleton-affiliated author profiles
 people: 166 from other Faculty rosters, 135 with Carleton outputs in OpenAlex for these years
 people: 795 so far; 198 web-listed faculty had no Carleton outputs in OpenAlex for these years
 people: 39 more found through NSERC/SSHRC grants; 834 in total
-world baseline: 2358 topics, 75,112,749 works worldwide 2021-2026
-university data.json: 834 people, 20177 outputs, 6.6 MB
-company citers: 3012 company links across 1451 papers (210 batches)
-patents: USPTO: 18 Carleton applications and patents -> 21 matched to 12 researchers
-university signals.json: 1290 research lines
+world baseline: 2359 topics, 75,738,025 works worldwide 2021-2026
+university data.json: 834 people, 20214 outputs, 6.6 MB
+company citers: 3142 company links across 1505 papers (213 batches)
+patents: USPTO: 18 Carleton applications and patents -> 16 matched to 11 researchers
+university signals.json: 1322 research lines

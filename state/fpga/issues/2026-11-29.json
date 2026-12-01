@@ -1,0 +1,84 @@
+{
+ "issue": 4,
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "lead": "This week's three publications come from Law and Legal Studies, International Affairs (NPSIA), and Political Science, with one item from each unit. The topics are traditional, complementary and integrative medicine, Canadian priorities and global health, and a critical response to a book on capitalism. All three are single-author pieces, so there are no cross-unit collaborations to report this week.",
+ "units": [
+  {
+   "unit": "International Affairs (NPSIA)",
+   "items": [
+    {
+     "id": "W7239847704",
+     "who": [
+      [
+       "Valerie Percival",
+       "International Affairs (NPSIA)"
+      ]
+     ],
+     "who_note": "",
+     "title": "Canada and Carney’s priorities: a red flag for global health",
+     "url": "https://doi.org/10.1136/bmj-2026-101569",
+     "venue": "BMJ",
+     "date": "2026-11-25",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This BMJ piece by Valerie Percival (International Affairs (NPSIA)) is titled \"Canada and Carney's priorities: a red flag for global health.\" No abstract was available, so the summary is limited to what the title says: it appears to raise concerns about how the priorities of Canada and Prime Minister Carney may affect global health."
+    }
+   ]
+  },
+  {
+   "unit": "Law and Legal Studies",
+   "items": [
+    {
+     "id": "W7238812326",
+     "who": [
+      [
+       "Nadine Ijaz",
+       "Law and Legal Studies"
+      ]
+     ],
+     "who_note": "",
+     "title": "Letter: Applying the TCIM Typology with Formula-Pattern Correspondence: Response to Chang and Ma",
+     "url": "https://doi.org/10.1177/27683605261510818",
+     "venue": "Journal of Integrative and Complementary Medicine",
+     "date": "2026-11-22",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This is a letter in the Journal of Integrative and Complementary Medicine by Nadine Ijaz (Law and Legal Studies), responding to Chang and Ma. From the title, it concerns applying the TCIM Typology with Formula-Pattern Correspondence; no abstract was available, so nothing more can be said about its content."
+    }
+   ]
+  },
+  {
+   "unit": "Political Science",
+   "items": [
+    {
+     "id": "W7240044355",
+     "who": [
+      [
+       "Randall Germain",
+       "Political Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "After Capital? The Continuing Story of a Death Foretold",
+     "url": "https://doi.org/10.1080/07078552.2026.2757379",
+     "venue": "Studies in Political Economy",
+     "date": "2026-11-26",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "Randall Germain (Political Science) responds to Jodi Dean's book Capital's Grave, as part of a Studies in Political Economy special theme on the book. He agrees that it captures an important part of the current moment, but argues that Dean may underestimate how well capitalism can renew itself by finding new ways to create wealth, and he asks her to consider this more closely."
+    }
+   ]
+  }
+ ],
+ "brand": {
+  "title": "New from Carleton FPGA",
+  "page_title": "FPGA Weekly Digest",
+  "empty": "No new Faculty of Public and Global Affairs outputs were indexed this week.",
+  "dash_label": "Open the university dashboard",
+  "foot": "Summaries were written by Claude from each paper's abstract, so check the paper before quoting. Outputs are matched to the Faculty list using OpenAlex, which can miss outputs (books, chapters, law reviews and reports especially) or lag a few weeks behind publication."
+ }
+}
