@@ -184,5 +184,22 @@
   "outcome": "near miss",
   "title": "Disability Assessment and Prediction of Academic Accommodations for Students in Post-Secondary Education",
   "why": "evidence: Abstract reports no accuracy or agreement figures. It claims feasibility only"
+ },
+ "W7242210379": {
+  "week_end": "2026-12-06",
+  "outcome": "act",
+  "heading": "Toronto Harbour flushing study: modelling opening with Ottawa coastal engineers"
+ },
+ "W7242030412": {
+  "week_end": "2026-12-06",
+  "outcome": "near miss",
+  "title": "Self-Sovereignty Is Not Free: A Critical Analysis of Trust and Control in Identity Management",
+  "why": "evidence: Conceptual framework and use-case analysis. No prototype or performance results"
+ },
+ "W7242518003": {
+  "week_end": "2026-12-06",
+  "outcome": "near miss",
+  "title": "Mechanisms underlying cortisol-mediated lowering of CTmax in rainbow trout (Oncorhynchus mykiss): A role for TRPV channels",
+  "why": "market: The result is a physiological mechanism. No product or buyer is tied to it today; Carleton's role: Steven Cooke is middle author of three. First and last authors are at University of Ottawa; evidence: Lab implant and drug experiments in one species. No method with reported performance"
  }
 }
