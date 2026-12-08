@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-09",
+"fetched": "2026-12-08",
 "items": [
 {
 "name": "Abdou, AbdelRahman",
@@ -7459,19 +7459,19 @@
 },
 {
 "name": "Azar, Elie",
-"title": "Enabling climate-resilient and occupant-centric buildings through integrated occupant-building-environment modelling and analysis",
-"amount": 38000.0,
-"year": "2025-2026",
-"program": "Discovery Grants Program - Individual",
-"id": "832554"
-},
-{
-"name": "Azar, Elie",
 "title": "Sustainable Buildings and Communities",
 "amount": 120000.0,
 "year": "2025-2026",
 "program": "Canada Research Chairs",
 "id": "822093"
+},
+{
+"name": "Azar, Elie",
+"title": "Enabling climate-resilient and occupant-centric buildings through integrated occupant-building-environment modelling and analysis",
+"amount": 38000.0,
+"year": "2025-2026",
+"program": "Discovery Grants Program - Individual",
+"id": "832554"
 },
 {
 "name": "Balaji, Bhashyam",
@@ -7660,18 +7660,18 @@
 {
 "name": "Bin Sediq, Akram",
 "title": "Towards AI-Native Radio Resource Management",
-"amount": 12500.0,
-"year": "2025-2026",
-"program": "Discovery Launch Supplement",
-"id": "822907"
-},
-{
-"name": "Bin Sediq, Akram",
-"title": "Towards AI-Native Radio Resource Management",
 "amount": 43000.0,
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
 "id": "832555"
+},
+{
+"name": "Bin Sediq, Akram",
+"title": "Towards AI-Native Radio Resource Management",
+"amount": 12500.0,
+"year": "2025-2026",
+"program": "Discovery Launch Supplement",
+"id": "822907"
 },
 {
 "name": "Bose, Prosenjit",
@@ -7683,14 +7683,6 @@
 },
 {
 "name": "Boulay, Mark",
-"title": "Particle Astrophysics",
-"amount": 200000.0,
-"year": "2025-2026",
-"program": "Canada Research Chairs",
-"id": "822284"
-},
-{
-"name": "Boulay, Mark",
 "title": "The Global Argon Dark Matter Program - 2025",
 "amount": 990000.0,
 "year": "2025-2026",
@@ -7698,12 +7690,12 @@
 "id": "833582"
 },
 {
-"name": "Brady, Allyson",
-"title": "Deciphering biogeochemical controls on microplastic biodegradation in wetlands",
-"amount": 117084.0,
+"name": "Boulay, Mark",
+"title": "Particle Astrophysics",
+"amount": 200000.0,
 "year": "2025-2026",
-"program": "Alliance Grants",
-"id": "820258"
+"program": "Canada Research Chairs",
+"id": "822284"
 },
 {
 "name": "Brady, Allyson",
@@ -7712,6 +7704,14 @@
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
 "id": "828329"
+},
+{
+"name": "Brady, Allyson",
+"title": "Deciphering biogeochemical controls on microplastic biodegradation in wetlands",
+"amount": 117084.0,
+"year": "2025-2026",
+"program": "Alliance Grants",
+"id": "820258"
 },
 {
 "name": "Bruin, Jennifer",
@@ -7779,14 +7779,6 @@
 },
 {
 "name": "Chiasson, Sonia",
-"title": "Improving Usable Privacy and Security through Universal Design",
-"amount": 52000.0,
-"year": "2025-2026",
-"program": "Discovery Grants Program - Individual",
-"id": "828330"
-},
-{
-"name": "Chiasson, Sonia",
 "title": "EDIT-STEM: A technological platform for advancing equity, diversity, and inclusion in the natural sciences and engineering",
 "amount": 131000.0,
 "year": "2025-2026",
@@ -7794,12 +7786,12 @@
 "id": "819872"
 },
 {
-"name": "Cooke, Steven",
-"title": "Habitat Quality and the Energetics of Freshwater Fishes",
-"amount": 80000.0,
+"name": "Chiasson, Sonia",
+"title": "Improving Usable Privacy and Security through Universal Design",
+"amount": 52000.0,
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
-"id": "831455"
+"id": "828330"
 },
 {
 "name": "Cooke, Steven",
@@ -7824,6 +7816,14 @@
 "year": "2025-2026",
 "program": "Alliance Grants",
 "id": "814277"
+},
+{
+"name": "Cooke, Steven",
+"title": "Habitat Quality and the Energetics of Freshwater Fishes",
+"amount": 80000.0,
+"year": "2025-2026",
+"program": "Discovery Grants Program - Individual",
+"id": "831455"
 },
 {
 "name": "Crann, Jason",
@@ -8227,14 +8227,6 @@
 },
 {
 "name": "Guidolin, Leila",
-"title": "Integrated Rheometer-Microscopy Platform for Soft-Matter and Biomaterials Characterization",
-"amount": 150000.0,
-"year": "2025-2026",
-"program": "Research Tools and Instruments",
-"id": "833398"
-},
-{
-"name": "Guidolin, Leila",
 "title": "Deconstructing the extracellular matrix: imaging 3D-bioprinted models to understand the effect of abnormal mechano-environment on collagen remodeling",
 "amount": 66000.0,
 "year": "2025-2026",
@@ -8250,12 +8242,12 @@
 "id": "822139"
 },
 {
-"name": "Gunay, Burak",
-"title": "Occupant-centric demand-side management methods toward smart grid-interactive buildings",
-"amount": 50000.0,
+"name": "Guidolin, Leila",
+"title": "Integrated Rheometer-Microscopy Platform for Soft-Matter and Biomaterials Characterization",
+"amount": 150000.0,
 "year": "2025-2026",
-"program": "Discovery Grants Program - Individual",
-"id": "830134"
+"program": "Research Tools and Instruments",
+"id": "833398"
 },
 {
 "name": "Gunay, Burak",
@@ -8298,12 +8290,12 @@
 "id": "814208"
 },
 {
-"name": "Guo, Yuhong",
-"title": "Overcoming Barriers to Machine Learning via Deeper Data Exploitation",
-"amount": 46000.0,
+"name": "Gunay, Burak",
+"title": "Occupant-centric demand-side management methods toward smart grid-interactive buildings",
+"amount": 50000.0,
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
-"id": "828550"
+"id": "830134"
 },
 {
 "name": "Guo, Yuhong",
@@ -8314,12 +8306,12 @@
 "id": "822080"
 },
 {
-"name": "Gupta, Shulabh",
-"title": "Dynamic Millimeter wave Antennas & Electromagnetic Metasurfaces based on Advanced Engineered Materials",
-"amount": 53000.0,
+"name": "Guo, Yuhong",
+"title": "Overcoming Barriers to Machine Learning via Deeper Data Exploitation",
+"amount": 46000.0,
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
-"id": "830135"
+"id": "828550"
 },
 {
 "name": "Gupta, Shulabh",
@@ -8328,6 +8320,14 @@
 "year": "2025-2026",
 "program": "Alliance Grants",
 "id": "813158"
+},
+{
+"name": "Gupta, Shulabh",
+"title": "Dynamic Millimeter wave Antennas & Electromagnetic Metasurfaces based on Advanced Engineered Materials",
+"amount": 53000.0,
+"year": "2025-2026",
+"program": "Discovery Grants Program - Individual",
+"id": "830135"
 },
 {
 "name": "Hacker, Jerry",
@@ -8611,19 +8611,19 @@
 },
 {
 "name": "Johnson, Matthew",
-"title": "Development and Implementation of Novel Measurement, Reporting, and Verification (MRV) Protocols to Reduce Oil and Gas Methane Emissions",
-"amount": 289000.0,
-"year": "2025-2026",
-"program": "Alliance Grants",
-"id": "814155"
-},
-{
-"name": "Johnson, Matthew",
 "title": "Quantification and Mitigation of Methane Emissions in the Upstream Oil and Gas Sector",
 "amount": 62000.0,
 "year": "2025-2026",
 "program": "Discovery Grants Program - Individual",
 "id": "830823"
+},
+{
+"name": "Johnson, Matthew",
+"title": "Development and Implementation of Novel Measurement, Reporting, and Verification (MRV) Protocols to Reduce Oil and Gas Methane Emissions",
+"amount": 289000.0,
+"year": "2025-2026",
+"program": "Alliance Grants",
+"id": "814155"
 },
 {
 "name": "Joslin, Chris",
@@ -8788,18 +8788,18 @@
 {
 "name": "Laliberte, Jeremy",
 "title": "Digital Twin for Advanced Air Mobility Systems",
-"amount": 42000.0,
-"year": "2025-2026",
-"program": "Discovery Grants Program - Individual",
-"id": "828602"
-},
-{
-"name": "Laliberte, Jeremy",
-"title": "Digital Twin for Advanced Air Mobility Systems",
 "amount": 40000.0,
 "year": "2025-2026",
 "program": "DND/NSERC Discovery Grant Supplement",
 "id": "822804"
+},
+{
+"name": "Laliberte, Jeremy",
+"title": "Digital Twin for Advanced Air Mobility Systems",
+"amount": 42000.0,
+"year": "2025-2026",
+"program": "Discovery Grants Program - Individual",
+"id": "828602"
 },
 {
 "name": "Lau, David",

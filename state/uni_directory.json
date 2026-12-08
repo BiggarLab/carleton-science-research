@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-01",
+"fetched": "2026-12-08",
 "items": [
 {
 "first": "Abdullah",
@@ -3915,6 +3915,17 @@
 "orcid": ""
 },
 {
+"first": "James",
+"last": "Wright",
+"name": "James Wright",
+"title": "Professor",
+"units": [
+"Humanities",
+"Art History, Film and Music"
+],
+"orcid": ""
+},
+{
 "first": "Shawna",
 "last": "Dolansky",
 "name": "Shawna Dolansky",
@@ -4390,16 +4401,6 @@
 "last": "Hoefnagels",
 "name": "Anna Hoefnagels",
 "title": "Full Professor; Graduate Supervisor",
-"units": [
-"Art History, Film and Music"
-],
-"orcid": ""
-},
-{
-"first": "James",
-"last": "Wright",
-"name": "James Wright",
-"title": "Full Professor",
 "units": [
 "Art History, Film and Music"
 ],
@@ -8396,7 +8397,7 @@
 "first": "Lorraine",
 "last": "Dyke",
 "name": "Lorraine Dyke",
-"title": "Professor, Management and Strategy",
+"title": "Professor Emiritus",
 "units": [
 "Sprott School of Business"
 ],

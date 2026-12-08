@@ -9,7 +9,7 @@ directory: english: 36 faculty listings
 directory: french: 14 faculty listings
 directory: geography: 11 faculty listings
 directory: history: 37 faculty listings
-directory: chum: 68 faculty listings
+directory: chum: 69 faculty listings
 directory: icslac: 1 faculty listings
 directory: arthistory: 10 faculty listings
 directory: filmstudies: 10 faculty listings
@@ -34,6 +34,19 @@ directory: globalstudies: 10 faculty listings
 directory: akcollege: 5 faculty listings
 directory: sprott: 63 faculty listings
 directory: 839 faculty across 35 department sites
+NSERC FY2020: 445 awards but only the first 250 can be listed
+NSERC FY2021: 457 awards but only the first 250 can be listed
+NSERC FY2022: 486 awards but only the first 250 can be listed
+NSERC FY2023: 451 awards but only the first 250 can be listed
+NSERC FY2024: 446 awards but only the first 250 can be listed
+NSERC FY2025: 450 awards but only the first 250 can be listed
+NSERC: 1500 Carleton awards listed, 1101 research grants
+SSHRC FY2020: 154 Carleton research grants (columns: cle, File Number, Name-Nom, Role-Rôle,  Amount-Montant , Fiscal_Year-Exercice_financier, Institution, Établissement)
+SSHRC FY2021: 168 Carleton research grants (columns: cle, File Number, Name-Nom, Role-Rôle, Amount-Montant, Fiscal_Year-Exercice_financier, Institution, Établissement)
+SSHRC FY2022: 190 Carleton research grants (columns: cle, File_Number, Name-Nom, Role-Rôle, Amount-Montant, Fiscal_Year-Exercice_financier, Institution, Établissement)
+SSHRC FY2023: 181 Carleton research grants (columns: cle, File_Number, Name-Nom, Role-Rôle, Amount-Montant, Fiscal_Year-Exercice_financier, Institution, Établissement)
+SSHRC FY2024: 171 Carleton research grants (columns: cle, File_Number, Name-Nom, Role-Rôle, Amount-Montant, Fiscal_Year-Exercice_financier, Institution, Établissement)
+SSHRC FY2025: 180 Carleton research grants (columns: cle, File_Number, Name-Nom, Role-Rôle, Amount-Montant, Fiscal_Year-Exercice_financier, Institution, Établissement)
 works: 2000 read
 works: 4000 read
 works: 6000 read
@@ -44,12 +57,12 @@ works: 14000 read
 works: 16000 read
 works: 18000 read
 works: 20000 read
-works: 20214 Carleton outputs since 2021, 8092 Carleton-affiliated author profiles
+works: 20780 Carleton outputs since 2021, 8322 Carleton-affiliated author profiles
 people: 166 from other Faculty rosters, 135 with Carleton outputs in OpenAlex for these years
 people: 795 so far; 198 web-listed faculty had no Carleton outputs in OpenAlex for these years
-people: 39 more found through NSERC/SSHRC grants; 834 in total
-world baseline: 2359 topics, 75,738,025 works worldwide 2021-2026
-university data.json: 834 people, 20214 outputs, 6.6 MB
-company citers: 3142 company links across 1505 papers (213 batches)
+people: 43 more found through NSERC/SSHRC grants; 838 in total
+world baseline: 2368 topics, 76,958,017 works worldwide 2021-2026
+university data.json: 838 people, 20780 outputs, 6.7 MB
+company citers: 3229 company links across 1530 papers (215 batches)
 patents: USPTO: 18 Carleton applications and patents -> 16 matched to 11 researchers
-university signals.json: 1322 research lines
+university signals.json: 1344 research lines
