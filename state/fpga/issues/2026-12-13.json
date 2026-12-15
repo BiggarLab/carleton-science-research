@@ -1,0 +1,38 @@
+{
+ "issue": 5,
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "lead": "This week's digest has one publication, from the School of Public Policy and Administration. Robert Shepherd has a paper in Canadian Public Administration on accountability, relational governance and implementation. No abstract was available, so the summary is based on the title only. There are no cross-unit collaborations to report this week.",
+ "units": [
+  {
+   "unit": "Public Policy and Administration",
+   "items": [
+    {
+     "id": "W7249827655",
+     "who": [
+      [
+       "Robert Shepherd",
+       "Public Policy and Administration"
+      ]
+     ],
+     "who_note": "",
+     "title": "When Design Meets Practice: Accountability, Relational Governance and Implementation in Canadian Public Administration",
+     "url": "https://doi.org/10.1111/capa.70092",
+     "venue": "Canadian Public Administration",
+     "date": "2026-12-09",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "No abstract was available, so this summary is based only on the title. The paper, published in Canadian Public Administration, appears to look at accountability, relational governance and implementation in Canadian public administration, and at how policy design relates to practice."
+    }
+   ]
+  }
+ ],
+ "brand": {
+  "title": "New from Carleton FPGA",
+  "page_title": "FPGA Weekly Digest",
+  "empty": "No new Faculty of Public and Global Affairs outputs were indexed this week.",
+  "dash_label": "Open the university dashboard",
+  "foot": "Summaries were written by Claude from each paper's abstract, so check the paper before quoting. Outputs are matched to the Faculty list using OpenAlex, which can miss outputs (books, chapters, law reviews and reports especially) or lag a few weeks behind publication."
+ }
+}
