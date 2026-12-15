@@ -1,0 +1,382 @@
+{
+ "issue": 11,
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "lead": "Thirteen publications this week came from six units. Biology had three (a Canadian study of urban overlap with imperiled species habitat, a perspective on the Queen's University Biological Station, and a fungal enzyme mutant screen). Biochemistry had two (a tribute review on Kenneth Storey's work and a plant suberin preprint), and Physics had three, including two ATLAS collaboration papers with six Carleton authors. Earth Sciences (two Hillary Maddin papers on Nova Scotia fossils), Mathematics & Statistics (two arXiv preprints) and Chemistry (one review) each contributed. No paper this week lists Carleton authors from more than one unit, and the only large collaborations are the two ATLAS papers, which involve external partners.",
+ "units": [
+  {
+   "unit": "Biochemistry",
+   "items": [
+    {
+     "id": "W7250211805",
+     "who": [
+      [
+       "Kyle Biggar",
+       "Biochemistry"
+      ],
+      [
+       "William Willmore",
+       "Biochemistry"
+      ]
+     ],
+     "who_note": "",
+     "title": "Metabolic rate depression and the molecular playbook of survival: a tribute to Kenneth B. Storey (1949–2025)",
+     "url": "https://doi.org/10.1242/jeb.253038",
+     "venue": "Journal of Experimental Biology",
+     "date": "2026-12-10",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This review follows Kenneth Storey's five decades of research on how animals cut their metabolism to survive freezing, low oxygen, hibernation and dehydration, organized into four eras of his work. The authors say this framework has direct relevance to organ preservation, cryobiology and stress medicine, and they note that Storey trained a generation of comparative biochemists."
+    }
+   ]
+  },
+  {
+   "unit": "Biology",
+   "items": [
+    {
+     "id": "W7250359045",
+     "who": [
+      [
+       "Grégory Bulté",
+       "Biology"
+      ],
+      [
+       "Steven Cooke",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Queen's University Biological Station: experimental biology across temperate lakes, wetlands, meadows and forests",
+     "url": "https://doi.org/10.1242/jeb.253454",
+     "venue": "Journal of Experimental Biology",
+     "date": "2026-12-11",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This perspective piece describes the Queen's University Biological Station in eastern Ontario, a field station that supports experimental work on wild animals in their natural settings. It reviews case studies across insects, fish, amphibians, reptiles, birds and mammals, and argues that inland field stations are needed to link lab and field research and that sustaining them is increasingly urgent as climate and land use change."
+    },
+    {
+     "id": "W4407309155",
+     "who": [
+      [
+       "Dalal Hanna",
+       "Biology"
+      ],
+      [
+       "Rachel Buxton",
+       "Biology"
+      ],
+      [
+       "Christina Davy",
+       "Biology"
+      ],
+      [
+       "Joe Bennett",
+       "Biology"
+      ],
+      [
+       "Steven Cooke",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Untapped potential of conservation in cities to protect imperiled species",
+     "url": "https://doi.org/10.1111/csp2.70482",
+     "venue": "Conservation Science and Practice",
+     "date": "2026-12-09",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The authors mapped the critical habitat of 288 imperiled species in Canada against urban areas and found that 81 species have more than 75% of their mapped critical habitat within metropolitan areas. They also reviewed plans from 42 Canadian cities: 72% mention imperiled species and 52% outline actions. The authors conclude that cities have untapped potential to protect these species."
+    }
+   ]
+  },
+  {
+   "unit": "Chemistry",
+   "items": [
+    {
+     "id": "W7248788448",
+     "who": [
+      [
+       "Apollinaire Tsopmo",
+       "Chemistry"
+      ]
+     ],
+     "who_note": "",
+     "title": "Mass spectrometry approaches for investigating protein-polyphenol interactions",
+     "url": "https://doi.org/10.37349/eff.2026.1010210",
+     "venue": "Exploration of Foods and Foodomics",
+     "date": "2026-12-07",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This review covers how mass spectrometry is used to study the way proteins and polyphenols bind to each other, which affects food functionality, digestibility and bioactivity. It compares approaches and instruments, and notes that preserving weak interactions and resolving complex reaction mixtures remain difficult. The authors suggest combining hydrogen-deuterium exchange mass spectrometry with bioinformatics in future work."
+    }
+   ]
+  },
+  {
+   "unit": "Earth Sciences",
+   "items": [
+    {
+     "id": "W7248778775",
+     "who": [
+      [
+       "Hillary Maddin",
+       "Earth Sciences"
+      ]
+     ],
+     "who_note": "",
+     "title": "A review of the depositional environment and tetrapod fauna of the Upper Carboniferous ‘Hebert beds’ of the Joggins Formation (Nova Scotia) with a description of a new, large embolomere from the locality",
+     "url": "https://doi.org/10.1144/gslspecpub2023-197",
+     "venue": "Geological Society London Special Publications",
+     "date": "2026-12-08",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "The authors describe a fossil pelvis from the Joggins Fossil Cliffs in Nova Scotia that belongs to the largest tetrapod known from the site, and classify it as an embolomere distinct from the only other one known there, Calligenethlon. They also review the environment and the tetrapod fauna of the Hebert beds, with revised classifications, which adds to a picture of the ecosystem that was based mainly on the site's 'stump' fauna."
+    },
+    {
+     "id": "W7248780790",
+     "who": [
+      [
+       "Hillary Maddin",
+       "Earth Sciences"
+      ]
+     ],
+     "who_note": "",
+     "title": "Fishes of the Horton Bluff Formation",
+     "url": "https://doi.org/10.1144/gslspecpub2026-52",
+     "venue": "Geological Society London Special Publications",
+     "date": "2026-12-08",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "The authors examined fish specimens from the Horton Bluff Formation in Nova Scotia held in museum collections across northeastern North America and checked earlier identifications. They removed five taxa that had been assigned using European genera, and the formation's environment was a brackish seaside embayment, not a lake. They question whether European genera apply to Atlantic Canadian fossil fishes, since such assignments may hide real environmental or biogeographic differences."
+    }
+   ]
+  },
+  {
+   "unit": "Physics",
+   "items": [
+    {
+     "id": "W7108226660",
+     "who": [
+      [
+       "Dag Gillberg",
+       "Physics"
+      ],
+      [
+       "Jesse Heilman",
+       "Physics"
+      ],
+      [
+       "Alain Bellerive",
+       "Physics"
+      ],
+      [
+       "Kevin Graham",
+       "Physics"
+      ],
+      [
+       "Thomas Koffas",
+       "Physics"
+      ],
+      [
+       "Manuella Vincter",
+       "Physics"
+      ]
+     ],
+     "who_note": "with a large collaboration",
+     "title": "Search for H → c c ¯ and Measurement of H → b b ¯ in Vector-Boson Fusion Production with the ATLAS Detector",
+     "url": "https://doi.org/10.1103/6jm3-jyrl",
+     "venue": "Physical Review Letters",
+     "date": "2026-12-07",
+     "oa": true,
+     "big": true,
+     "cross": false,
+     "summary": "The ATLAS collaboration searched for Higgs bosons decaying to charm quarks in vector-boson fusion production, and found no signal, setting an upper limit of 41 times the Standard Model prediction. It also measured Higgs decay to bottom quarks in the same production mode, and combined with earlier results this reaches 3.2 standard deviations, which the authors describe as evidence for the process."
+    },
+    {
+     "id": "W7160883738",
+     "who": [
+      [
+       "Dag Gillberg",
+       "Physics"
+      ],
+      [
+       "Jesse Heilman",
+       "Physics"
+      ],
+      [
+       "Alain Bellerive",
+       "Physics"
+      ],
+      [
+       "Kevin Graham",
+       "Physics"
+      ],
+      [
+       "Thomas Koffas",
+       "Physics"
+      ],
+      [
+       "Manuella Vincter",
+       "Physics"
+      ]
+     ],
+     "who_note": "with a large collaboration",
+     "title": "Performance and efficiency of a transformer-based quark/gluon jet tagger in the ATLAS experiment",
+     "url": "https://doi.org/10.1140/epjc/s10052-026-15797-8",
+     "venue": "The European Physical Journal C",
+     "date": "2026-12-07",
+     "oa": true,
+     "big": true,
+     "cross": false,
+     "summary": "The ATLAS collaboration developed a transformer-based deep-learning tagger to tell jets from quarks apart from jets from gluons, and measured its performance in Run 2 and Run 3 data. Two methods were used to measure it, and the newer 'jet topics' method gave smaller uncertainties, with up to 20% less systematic uncertainty in some regions. The authors say this provides a robust tool for Standard Model measurements and searches for new physics."
+    }
+   ]
+  }
+ ],
+ "innovation": {
+  "opportunities": [
+   {
+    "tier": "act",
+    "id": "W7250272657",
+    "heading": "Covering array constructions that improve 172 published size bounds",
+    "what": "The authors give an algebraic construction of covering perfect hash families. The resulting covering arrays improve best-known upper bounds for 172 of 417 table values tested.",
+    "market_fit": "Test design tools generate covering arrays for pairwise and t-way software testing. Vendors sell licences to QA teams. Smaller arrays mean fewer tests per suite.",
+    "partners": [
+     {
+      "name": "Hexawise (Idera)",
+      "location": "International",
+      "why": "Sells combinatorial test design software; product site is live."
+     },
+     {
+      "name": "JMP (SAS)",
+      "location": "International",
+      "why": "JMP Pro includes a Covering Array platform for test design."
+     },
+     {
+      "name": "NIST (ACTS tool)",
+      "location": "United States",
+      "why": "Government tool for t-way testing; second partner only."
+     }
+    ],
+    "next_step": "Brett Stevens to ask Hexawise and JMP to test their generators against the 172 improved values. Scope any follow-up as a Mitacs Accelerate project. Flag University of Ottawa as first-author institution. No warm contacts on file.",
+    "licensing_note": "Partnership. The arXiv preprint is public and the result is a construction, so this is a know-how play, not a licence.",
+    "checks": {
+     "market": true,
+     "partner": true,
+     "carleton_role": true,
+     "evidence": true
+    },
+    "evidence": {
+     "market": "Software QA teams already buy test design tools such as Hexawise and JMP Pro.",
+     "partner": "Hexawise and JMP verified active; no Ottawa or Canadian company found.",
+     "carleton_role": "Brett Stevens is last author; first author is at University of Ottawa.",
+     "evidence": "Construction improves 172 of 417 covering array table values."
+    }
+   }
+  ],
+  "near_misses": [
+   {
+    "id": "W7247654789",
+    "title": "Screening of a fungal cutinase mutant library identifies variants with altered esterase activity",
+    "why": "evidence: 222 variants screened on surrogate substrates; one reconstructed mutant; no application substrate or performance data",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Industrial esterase and lipase buyers exist; Novonesis sells lipases for oils, fats and pharmaceutical intermediates."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Novonesis is operating and sells lipases; Carbios licenses enzymatic PET recycling."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "Said Abubakar is first author and Eugene Fletcher is last author, both Carleton."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "222 variants screened on surrogate substrates; one reconstructed mutant; no application substrate or performance data."
+     }
+    },
+    "would_change": "Variants tested on a real substrate, such as PET, with activity data."
+   },
+   {
+    "id": "W7248863022",
+    "title": "A temporally resolved analysis of AtMYB41-induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression",
+    "why": "market: No paying buyer found for suberin-enhanced crops; the work is mechanism only; partner: No company verified; Salk Institute is a non-profit, and BGI cites the line without a suberin link; Carleton's role: Owen Rowland is a middle author; first and last authors are at University of Nevada, Reno; evidence: Transient expression in N. benthamiana leaves only; no crop or field validation",
+    "checks": {
+     "market": {
+      "pass": false,
+      "note": "No paying buyer found for suberin-enhanced crops; the work is mechanism only."
+     },
+     "partner": {
+      "pass": false,
+      "note": "No company verified; Salk Institute is a non-profit, and BGI cites the line without a suberin link."
+     },
+     "carleton_role": {
+      "pass": false,
+      "note": "Owen Rowland is a middle author; first and last authors are at University of Nevada, Reno."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Transient expression in N. benthamiana leaves only; no crop or field validation."
+     }
+    },
+    "would_change": "A Carleton-led crop trial showing suberin gain, with a named buyer."
+   }
+  ],
+  "skipped": [
+   {
+    "id": "W7250211805",
+    "reason": "tribute review article"
+   },
+   {
+    "id": "W4407309155",
+    "reason": "policy and mapping study"
+   },
+   {
+    "id": "W7250359045",
+    "reason": "perspective on a field station"
+   },
+   {
+    "id": "W7248788448",
+    "reason": "review article"
+   },
+   {
+    "id": "W7248778775",
+    "reason": "palaeontology description"
+   },
+   {
+    "id": "W7248780790",
+    "reason": "palaeontology review"
+   },
+   {
+    "id": "W7249780872",
+    "reason": "pure algebra theory"
+   },
+   {
+    "id": "W7247785515",
+    "reason": "theoretical particle physics"
+   }
+  ],
+  "screened": "",
+  "counts": {
+   "papers": 13,
+   "large_collaborations": 2,
+   "screened": 3,
+   "skipped": 8
+  }
+ },
+ "also_title": "Preprints",
+ "also": [
+  "Owen Rowland (Biochemistry): A temporally resolved analysis of AtMYB41 -induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression. bioRxiv (Cold Spring Harbor Laboratory), 2026-12-08.",
+  "Eugene Fletcher (Biology): Screening of a fungal cutinase mutant library identifies variants with altered esterase activity. Research Square, 2026-12-07.",
+  "Yuly Billig (Mathematics & Statistics): $AV$-envelopes of simple $\\mathfrak{sl}_2$-modules. arXiv, 2026-12-08.",
+  "Brett Stevens (Mathematics & Statistics): Covering Perfect Hash Families from a Generalization of Bush's Orthogonal Array Construction. arXiv, 2026-12-09.",
+  "Heather Logan (Physics): Distinguishing $U(1)$ from $Z_2$ symmetry in the two-Higgs-doublet model. arXiv, 2026-12-04."
+ ]
+}

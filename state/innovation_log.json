@@ -201,5 +201,22 @@
   "outcome": "near miss",
   "title": "Mechanisms underlying cortisol-mediated lowering of CTmax in rainbow trout (Oncorhynchus mykiss): A role for TRPV channels",
   "why": "market: The result is a physiological mechanism. No product or buyer is tied to it today; Carleton's role: Steven Cooke is middle author of three. First and last authors are at University of Ottawa; evidence: Lab implant and drug experiments in one species. No method with reported performance"
+ },
+ "W7250272657": {
+  "week_end": "2026-12-13",
+  "outcome": "act",
+  "heading": "Covering array constructions that improve 172 published size bounds"
+ },
+ "W7247654789": {
+  "week_end": "2026-12-13",
+  "outcome": "near miss",
+  "title": "Screening of a fungal cutinase mutant library identifies variants with altered esterase activity",
+  "why": "evidence: 222 variants screened on surrogate substrates; one reconstructed mutant; no application substrate or performance data"
+ },
+ "W7248863022": {
+  "week_end": "2026-12-13",
+  "outcome": "near miss",
+  "title": "A temporally resolved analysis of AtMYB41-induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression",
+  "why": "market: No paying buyer found for suberin-enhanced crops; the work is mechanism only; partner: No company verified; Salk Institute is a non-profit, and BGI cites the line without a suberin link; Carleton's role: Owen Rowland is a middle author; first and last authors are at University of Nevada, Reno; evidence: Transient expression in N. benthamiana leaves only; no crop or field validation"
  }
 }
