@@ -218,5 +218,28 @@
   "outcome": "near miss",
   "title": "A temporally resolved analysis of AtMYB41-induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression",
   "why": "market: No paying buyer found for suberin-enhanced crops; the work is mechanism only; partner: No company verified; Salk Institute is a non-profit, and BGI cites the line without a suberin link; Carleton's role: Owen Rowland is a middle author; first and last authors are at University of Nevada, Reno; evidence: Transient expression in N. benthamiana leaves only; no crop or field validation"
+ },
+ "W7252632506": {
+  "week_end": "2026-12-20",
+  "outcome": "act",
+  "heading": "Carleton attack on Quantropi's post-quantum key exchange scheme"
+ },
+ "W7252557637": {
+  "week_end": "2026-12-20",
+  "outcome": "near miss",
+  "title": "A deep learning approach to geological mapping from text outcrop descriptions",
+  "why": "Carleton's role: Christopher Lawley is third of four authors. Natural Resources Canada holds first and last; evidence: Method was run on one region, the Ungava Peninsula. The abstract reports no accuracy figures"
+ },
+ "W7253036280": {
+  "week_end": "2026-12-20",
+  "outcome": "near miss",
+  "title": "Multi-Fishes Habitat Hotspots Derived From Distribution Models in a Large Lake Using a Decade of Tracking Data",
+  "why": "market: Output is a Lake Ontario habitat map for public agencies. No paying commercial buyer is identified; Carleton's role: Steven Cooke is second of nine authors. Windsor holds first and Fisheries and Oceans Canada holds last"
+ },
+ "W7252247233": {
+  "week_end": "2026-12-20",
+  "outcome": "near miss",
+  "title": "LC–ESI-MS/MS Characterization of Phenolic Profile, Anti-Acetylcholinesterase and Antiproliferative Effect of the Methanolic Almond (Prunus amygdalus) Extract",
+  "why": "market: No product category is named. The abstract reports only in vitro and in silico activity; partner: No company is named in the paper, and none was verified for this extract; Carleton's role: Farah Hosseinian is fifth of six authors. Tunis holds first and last; evidence: In vitro and in silico only, and the antiproliferative effect was weak"
  }
 }

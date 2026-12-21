@@ -1,0 +1,432 @@
+{
+ "issue": 12,
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "lead": "This week's 12 publications come from six units: Biology (3), Computer Science (3), Mathematics & Statistics (2), Physics (2), Chemistry (1) and Earth Sciences (1). Biology's papers cover forest fragmentation in tropical and eastern Ontario forests and fish habitat in Lake Ontario. Computer Science has work on graph theory, search algorithms and e-proctoring privacy, and Mathematics & Statistics has one paper on quantum groups and one on a cryptographic attack. Physics contributed two ATLAS collaboration papers, including an observation of paired longitudinally polarized Z bosons. None of the papers lists authors from more than one Carleton unit. The two Biology fragmentation papers share Lenore Fahrig, and the two Physics papers come from the large international ATLAS team.",
+ "units": [
+  {
+   "unit": "Biology",
+   "items": [
+    {
+     "id": "W7253036280",
+     "who": [
+      [
+       "Steven Cooke",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Multi‐Fishes Habitat Hotspots Derived From Distribution Models in a Large Lake Using a Decade of Tracking Data",
+     "url": "https://doi.org/10.1111/faf.70124",
+     "venue": "Fish and Fisheries",
+     "date": "2026-12-19",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This study combined more than 9 million acoustic telemetry locations for 19 fish species in Lake Ontario (2010 to 2021) with environmental data to map habitat hotspots. Hotspots were more common in the western half of the lake and along the transition between nearshore and offshore waters, and the authors say these areas can help prioritize management, conservation or restoration."
+    },
+    {
+     "id": "W7252921130",
+     "who": [
+      [
+       "Federico Riva",
+       "Biology"
+      ],
+      [
+       "Lenore Fahrig",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Tropical Forest Fragmentation Revisited: Consensus, Challenges, and Future Directions",
+     "url": "https://doi.org/10.1111/btp.70318",
+     "venue": "Biotropica",
+     "date": "2026-12-17",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "Researchers from a conference panel reviewed 50 years of disagreement about how forest fragmentation affects biodiversity. They found that much of the disagreement comes from different definitions of fragmentation, and they propose five research priorities, mainly on the effects of fragmentation per se in tropical forests."
+    },
+    {
+     "id": "W7252673538",
+     "who": [
+      [
+       "Lenore Fahrig",
+       "Biology"
+      ]
+     ],
+     "who_note": "",
+     "title": "Edge effects do not predict effects of fragmentation per se on understory forest plants",
+     "url": "https://doi.org/10.1007/s10980-026-02506-9",
+     "venue": "Landscape Ecology",
+     "date": "2026-12-17",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The authors tested whether edge effects on forest understory plants predict how those plants respond to fragmentation across whole landscapes, using 72 edge-to-interior transects and 70 landscapes in eastern Ontario. Edge effects were not positively related to fragmentation effects, so the authors advise against drawing conclusions about fragmentation from patch-scale edge studies."
+    }
+   ]
+  },
+  {
+   "unit": "Chemistry",
+   "items": [
+    {
+     "id": "W7252247233",
+     "who": [
+      [
+       "Farah Hosseinian",
+       "Chemistry"
+      ]
+     ],
+     "who_note": "",
+     "title": "LC–ESI-MS/MS Characterization of Phenolic Profile, Anti-Acetylcholinesterase and Antiproliferative Effect of the Methanolic Almond (Prunus amygdalus) Extract",
+     "url": "https://doi.org/10.3390/molecules31244611",
+     "venue": "Molecules",
+     "date": "2026-12-14",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This laboratory and computer-modelling study characterized the phenolic compounds in a methanol extract of almonds and tested its effect on acetylcholinesterase, a target for Alzheimer's disease drugs. The extract inhibited the enzyme in vitro and showed an additive effect with donepezil, but its effect against HT-29 and U-87 MG cancer cells was relatively weak."
+    }
+   ]
+  },
+  {
+   "unit": "Computer Science",
+   "items": [
+    {
+     "id": "W7128544575",
+     "who": [
+      [
+       "Prosenjit Bose",
+       "Computer Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "Cops and Robber in Graphs with Bounded Vertex Cover Number",
+     "url": "https://doi.org/10.37236/15212",
+     "venue": "The Electronic Journal of Combinatorics",
+     "date": "2026-12-18",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The paper studies the cops and robber game on graphs, which asks how many pursuers are needed to catch a robber moving on a network. It shows that for connected graphs with vertex cover number k, the number of cops needed is at most k/2^((1-o(1))√log k), which the authors describe as the first sublinear bound in terms of vertex cover number."
+    },
+    {
+     "id": "W7252564053",
+     "who": [
+      [
+       "Evangelos Kranakis",
+       "Computer Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "Multimodal search on a line",
+     "url": "https://doi.org/10.1016/j.tcs.2026.116360",
+     "venue": "Theoretical Computer Science",
+     "date": "2026-12-16",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The authors study how a single searcher moving along a line can find a target that is detectable only when the searcher uses the correct one of p search modes, a problem motivated by underground object detection technologies. They prove tight upper and lower bounds on the competitive ratio, and they give a practical approximation algorithm that needs only a finite number of direction changes."
+    },
+    {
+     "id": "W7208769069",
+     "who": [
+      [
+       "Sonia Chiasson",
+       "Computer Science"
+      ]
+     ],
+     "who_note": "",
+     "title": "E-Proctoring Perspectives: A Student–Instructor Comparative Analysis through the Lens of Networked Privacy",
+     "url": "https://doi.org/10.1145/3843769",
+     "venue": "ACM Transactions on Computer-Human Interaction",
+     "date": "2026-12-15",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The researchers interviewed 19 instructors and 14 students at a large Canadian university about e-proctoring software and analyzed the responses using a networked privacy framework. The paper compares the two groups' views and offers recommendations for institutions, instructors and technology providers."
+    }
+   ]
+  },
+  {
+   "unit": "Earth Sciences",
+   "items": [
+    {
+     "id": "W7252557637",
+     "who": [
+      [
+       "Christopher Lawley",
+       "Earth Sciences"
+      ]
+     ],
+     "who_note": "",
+     "title": "A deep learning approach to geological mapping from text outcrop descriptions",
+     "url": "https://doi.org/10.1144/esss2026-025",
+     "venue": "Earth Science, Systems and Society",
+     "date": "2026-12-16",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The authors trained neural networks on text descriptions of bedrock outcrops from the Ungava Peninsula in Quebec, combining them with geophysical data and location. The model could spatially interpolate the descriptions, identify major rock assemblages and track geological boundaries, which suggests historical outcrop descriptions can support machine learning-based mapping."
+    }
+   ]
+  },
+  {
+   "unit": "Mathematics & Statistics",
+   "items": [
+    {
+     "id": "W4407310323",
+     "who": [
+      [
+       "Jason Crann",
+       "Mathematics & Statistics"
+      ],
+      [
+       "Matthias Neufang",
+       "Mathematics & Statistics"
+      ]
+     ],
+     "who_note": "",
+     "title": "Fejér representations for discrete quantum groups, and applications",
+     "url": "https://doi.org/10.1017/s0305004126102515",
+     "venue": "Mathematical Proceedings of the Cambridge Philosophical Society",
+     "date": "2026-12-16",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "The paper proves that a discrete quantum group has the approximation property if and only if a Fejér-type representation holds for its crossed products, which are algebraic constructions used in operator algebra. The authors use this to extend several existing results to such groups and to give new characterisations of certain invariant bimodules. This is a pure mathematics result with no applied claims in the abstract."
+    }
+   ]
+  },
+  {
+   "unit": "Physics",
+   "items": [
+    {
+     "id": "W7168375949",
+     "who": [
+      [
+       "Dag Gillberg",
+       "Physics"
+      ],
+      [
+       "Jesse Heilman",
+       "Physics"
+      ],
+      [
+       "Alain Bellerive",
+       "Physics"
+      ],
+      [
+       "Kevin Graham",
+       "Physics"
+      ],
+      [
+       "Thomas Koffas",
+       "Physics"
+      ],
+      [
+       "Manuella Vincter",
+       "Physics"
+      ]
+     ],
+     "who_note": "with a large collaboration",
+     "title": "Observation of Pair Production of Longitudinally Polarized Z Bosons in Four-Lepton Final State with the ATLAS Detector",
+     "url": "https://doi.org/10.1103/sbzy-wrhr",
+     "venue": "Physical Review Letters",
+     "date": "2026-12-17",
+     "oa": true,
+     "big": true,
+     "cross": false,
+     "summary": "The ATLAS collaboration measured how often pairs of Z bosons are produced with both particles longitudinally polarized, using proton-proton collision data at 13.6 TeV. The measured polarization fractions are consistent with the standard model, and combined with an earlier 13 TeV measurement they give the first observation of this process, at 6.5 standard deviations observed and 5.6 expected."
+    },
+    {
+     "id": "W7204250238",
+     "who": [
+      [
+       "Dag Gillberg",
+       "Physics"
+      ],
+      [
+       "Jesse Heilman",
+       "Physics"
+      ],
+      [
+       "Alain Bellerive",
+       "Physics"
+      ],
+      [
+       "Kevin Graham",
+       "Physics"
+      ],
+      [
+       "Thomas Koffas",
+       "Physics"
+      ],
+      [
+       "Manuella Vincter",
+       "Physics"
+      ]
+     ],
+     "who_note": "with a large collaboration",
+     "title": "Search for new scalars via X → S H → b b ¯ b b ¯ in proton-proton collisions at s = 13 TeV with the ATLAS detector",
+     "url": "https://doi.org/10.1103/6c4r-w7g2",
+     "venue": "Physical Review D",
+     "date": "2026-12-14",
+     "oa": true,
+     "big": true,
+     "cross": false,
+     "summary": "The ATLAS collaboration searched for a new heavy particle X that decays into a Standard Model Higgs boson and another scalar particle S, with each decaying into a bottom-antibottom quark pair, using Run 2 data at 13 TeV. No significant excess over the expected background was seen, so the paper sets upper limits on the production rate for X masses from 300 GeV to 6 TeV and S masses from 70 GeV to 5 TeV."
+    }
+   ]
+  }
+ ],
+ "innovation": {
+  "opportunities": [
+   {
+    "tier": "act",
+    "id": "W7252632506",
+    "heading": "Carleton attack on Quantropi's post-quantum key exchange scheme",
+    "what": "Carleton researchers show a classical key-recovery attack on the HPPK key encapsulation scheme. They suggest double-layered internal encryption as a countermeasure.",
+    "market_fit": "Post-quantum vendors and their defence, government and telecom customers need key exchange schemes that survive attack.",
+    "partners": [
+     {
+      "name": "Quantropi",
+      "location": "Ottawa, Canada",
+      "why": "Co-author Randy Kuang is its co-founder and chief scientist, and HPPK is its scheme."
+     },
+     {
+      "name": "PQShield",
+      "location": "United Kingdom",
+      "why": "Active PQC vendor with software and hardware products. It already cites Panario's research line."
+     }
+    ],
+    "next_step": "Panario to call Randy Kuang (Quantropi, Ottawa) about testing the double-layered countermeasure. The paper came from a Mitacs Accelerate internship, so propose a follow-on. Quantropi may co-own joint results.",
+    "licensing_note": "Partnership. The preprint is public on arXiv. It is a cryptanalysis method with no code found, so this is a know-how play, not a licence.",
+    "checks": {
+     "market": true,
+     "partner": true,
+     "carleton_role": true,
+     "evidence": true
+    },
+    "evidence": {
+     "market": "Post-quantum cryptography vendors sell key exchange products to defence, government and telecom buyers today.",
+     "partner": "Quantropi (Ottawa) is a current PQC vendor, and its chief scientist co-authored this paper.",
+     "carleton_role": "Daniel Johnson (Carleton) is first author and Daniel Panario (Carleton) is last author.",
+     "evidence": "Attack has success probability above 0.86 in theory and ran in under 1 second on a laptop."
+    }
+   }
+  ],
+  "near_misses": [
+   {
+    "id": "W7252557637",
+    "title": "A deep learning approach to geological mapping from text outcrop descriptions",
+    "why": "Carleton's role: Christopher Lawley is third of four authors. Natural Resources Canada holds first and last; evidence: Method was run on one region, the Ungava Peninsula. The abstract reports no accuracy figures",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Mineral exploration companies and geological surveys already buy geological modelling software and services."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Mira Geoscience (Montreal) sells geological modelling software and lists machine learning among its specialties."
+     },
+     "carleton_role": {
+      "pass": false,
+      "note": "Christopher Lawley is third of four authors. Natural Resources Canada holds first and last."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Method was run on one region, the Ungava Peninsula. The abstract reports no accuracy figures."
+     }
+    },
+    "would_change": "A Carleton-led follow-up with accuracy metrics on a second region."
+   },
+   {
+    "id": "W7253036280",
+    "title": "Multi-Fishes Habitat Hotspots Derived From Distribution Models in a Large Lake Using a Decade of Tracking Data",
+    "why": "market: Output is a Lake Ontario habitat map for public agencies. No paying commercial buyer is identified; Carleton's role: Steven Cooke is second of nine authors. Windsor holds first and Fisheries and Oceans Canada holds last",
+    "checks": {
+     "market": {
+      "pass": false,
+      "note": "Output is a Lake Ontario habitat map for public agencies. No paying commercial buyer is identified."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Ontario Power Generation operates hydro stations and funds eel passage research on Lake Ontario and the St. Lawrence."
+     },
+     "carleton_role": {
+      "pass": false,
+      "note": "Steven Cooke is second of nine authors. Windsor holds first and Fisheries and Oceans Canada holds last."
+     },
+     "evidence": {
+      "pass": true,
+      "note": "Models use over 9,000,000 telemetry locations across 19 species over a decade."
+     }
+    },
+    "would_change": "A Cooke-led habitat model for a utility site, funded by the utility."
+   },
+   {
+    "id": "W7252247233",
+    "title": "LC–ESI-MS/MS Characterization of Phenolic Profile, Anti-Acetylcholinesterase and Antiproliferative Effect of the Methanolic Almond (Prunus amygdalus) Extract",
+    "why": "market: No product category is named. The abstract reports only in vitro and in silico activity; partner: No company is named in the paper, and none was verified for this extract; Carleton's role: Farah Hosseinian is fifth of six authors. Tunis holds first and last; evidence: In vitro and in silico only, and the antiproliferative effect was weak",
+    "checks": {
+     "market": {
+      "pass": false,
+      "note": "No product category is named. The abstract reports only in vitro and in silico activity."
+     },
+     "partner": {
+      "pass": false,
+      "note": "No company is named in the paper, and none was verified for this extract."
+     },
+     "carleton_role": {
+      "pass": false,
+      "note": "Farah Hosseinian is fifth of six authors. Tunis holds first and last."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "In vitro and in silico only, and the antiproliferative effect was weak."
+     }
+    },
+    "would_change": "Carleton-led work showing activity in a model beyond in vitro assays."
+   }
+  ],
+  "skipped": [
+   {
+    "id": "W7252921130",
+    "reason": "review and large collaboration"
+   },
+   {
+    "id": "W7252673538",
+    "reason": "basic ecology, no commercial angle"
+   },
+   {
+    "id": "W7128544575",
+    "reason": "pure graph theory"
+   },
+   {
+    "id": "W7252564053",
+    "reason": "theoretical search algorithm, no prototype"
+   },
+   {
+    "id": "W7208769069",
+    "reason": "qualitative interview study"
+   },
+   {
+    "id": "W4407310323",
+    "reason": "pure mathematics"
+   }
+  ],
+  "screened": "",
+  "counts": {
+   "papers": 12,
+   "large_collaborations": 2,
+   "screened": 4,
+   "skipped": 6
+  }
+ },
+ "also_title": "Preprints",
+ "also": [
+  "Daniel Panario (Mathematics & Statistics): HPPK KEM and the Lattice Reconstitution Attack. arXiv, 2026-12-16."
+ ]
+}
