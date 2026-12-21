@@ -1,0 +1,61 @@
+{
+ "issue": 6,
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "lead": "This week's two publications come from the School of Journalism and Communication and the School of Public Policy and Administration, with no cross-unit collaborations. Hannah Dick (Journalism and Communication) examines the religious thinking within media theory. Amanda Clarke (Public Policy and Administration) reports survey results on how Canadians view government use of their personal data.",
+ "units": [
+  {
+   "unit": "Journalism and Communication",
+   "items": [
+    {
+     "id": "W7252744762",
+     "who": [
+      [
+       "Hannah Dick",
+       "Journalism and Communication"
+      ]
+     ],
+     "who_note": "",
+     "title": "Is Media Theory Religious Theory?",
+     "url": "https://doi.org/10.70064/mt.v10i2.1434",
+     "venue": "Media Theory",
+     "date": "2026-12-17",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This article looks at how religious ideas have shaped media theory, drawing on essays by Walter Benjamin, Max Horkheimer and Theodor Adorno, and Jürgen Habermas. The author argues that recognizing these religious influences helps clarify core media theory concepts such as technological reproducibility, the culture industry, and the public sphere."
+    }
+   ]
+  },
+  {
+   "unit": "Public Policy and Administration",
+   "items": [
+    {
+     "id": "W7252750112",
+     "who": [
+      [
+       "Amanda Clarke",
+       "Public Policy and Administration"
+      ]
+     ],
+     "who_note": "",
+     "title": "Privacy over convenience: The limited impact of administrative burdens on public attitudes toward government use of personal data",
+     "url": "https://doi.org/10.1080/15309576.2026.2775644",
+     "venue": "Public Performance & Management Review",
+     "date": "2026-12-17",
+     "oa": false,
+     "big": false,
+     "cross": false,
+     "summary": "This study used a randomized survey of 990 people in Canada, who completed either a high-burden or low-burden fictional online housing benefits application, to test how administrative burden affects attitudes toward government use of personal data. The high-burden group was slightly less confident in the program as a data steward, and most respondents who could choose picked the high-burden option to keep control of their data, which the authors call burden acceptance. This matters because it points to a trust deficit that could weaken the legitimacy of government efforts to reduce burdens by using personal data more."
+    }
+   ]
+  }
+ ],
+ "brand": {
+  "title": "New from Carleton FPGA",
+  "page_title": "FPGA Weekly Digest",
+  "empty": "No new Faculty of Public and Global Affairs outputs were indexed this week.",
+  "dash_label": "Open the university dashboard",
+  "foot": "Summaries were written by Claude from each paper's abstract, so check the paper before quoting. Outputs are matched to the Faculty list using OpenAlex, which can miss outputs (books, chapters, law reviews and reports especially) or lag a few weeks behind publication."
+ }
+}
