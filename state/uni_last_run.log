@@ -1,3 +1,39 @@
+directory: sce: 53 faculty listings
+directory: doe: 28 faculty listings
+directory: mae: 51 faculty listings
+directory: cee: 41 faculty listings
+directory: architecture: 28 faculty listings
+directory: engineering: 180 faculty listings
+directory: cognitivescience: 39 faculty listings
+directory: english: 36 faculty listings
+directory: french: 14 faculty listings
+directory: geography: 11 faculty listings
+directory: history: 37 faculty listings
+directory: chum: 69 faculty listings
+directory: icslac: 1 faculty listings
+directory: arthistory: 10 faculty listings
+directory: filmstudies: 10 faculty listings
+directory: music: 23 faculty listings
+directory: ssac: 0 faculty listings
+directory: fist: 50 faculty listings
+directory: slals: 38 faculty listings
+directory: philosophy: 5 faculty listings
+directory: psychology: 67 faculty listings
+directory: socanth: 42 faculty listings
+directory: economics: 42 faculty listings
+directory: polisci: 1 faculty listings
+directory: npsia: 23 faculty listings
+directory: sppa: 31 faculty listings
+directory: spa: 31 faculty listings
+directory: socialwork: 17 faculty listings
+directory: law: 31 faculty listings
+directory: criminology: 21 faculty listings
+directory: politicaleconomy: 68 faculty listings
+directory: eurus: 19 faculty listings
+directory: globalstudies: 10 faculty listings
+directory: akcollege: 5 faculty listings
+directory: sprott: 62 faculty listings
+directory: 838 faculty across 35 department sites
 works: 2000 read
 works: 4000 read
 works: 6000 read
@@ -8,13 +44,12 @@ works: 14000 read
 works: 16000 read
 works: 18000 read
 works: 20000 read
-works: 22000 read
-works: 21051 Carleton outputs since 2021, 8465 Carleton-affiliated author profiles
+works: 21129 Carleton outputs since 2021, 8458 Carleton-affiliated author profiles
 people: 166 from other Faculty rosters, 136 with Carleton outputs in OpenAlex for these years
 people: 796 so far; 196 web-listed faculty had no Carleton outputs in OpenAlex for these years
 people: 44 more found through NSERC/SSHRC grants; 840 in total
-world baseline: 2376 topics, 77,642,071 works worldwide 2021-2026
-university data.json: 840 people, 21051 outputs, 6.8 MB
-company citers: 3419 company links across 1616 papers (218 batches)
+world baseline: 2380 topics, 77,915,220 works worldwide 2021-2026
+university data.json: 840 people, 21129 outputs, 6.8 MB
+company citers: 3437 company links across 1620 papers (219 batches)
 patents: USPTO: 18 Carleton applications and patents -> 21 matched to 12 researchers
-university signals.json: 1349 research lines
+university signals.json: 1355 research lines

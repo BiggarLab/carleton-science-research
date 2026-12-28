@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-15",
+"fetched": "2026-12-28",
 "items": [
 {
 "first": "Abdullah",
@@ -7495,8 +7495,8 @@
 },
 {
 "first": "Hans-Martin",
-"last": "Jaeger",
-"name": "Hans-Martin Jaeger",
+"last": "Jaeger *",
+"name": "Hans-Martin Jaeger *",
 "title": "Associate Professor",
 "units": [
 "Political Economy"
@@ -7555,8 +7555,8 @@
 },
 {
 "first": "Dwayne",
-"last": "Winseck",
-"name": "Dwayne Winseck",
+"last": "Winseck *",
+"name": "Dwayne Winseck *",
 "title": "Professor, Director of the Global Media & Internet Concentration Project",
 "units": [
 "Political Economy"
@@ -7605,8 +7605,8 @@
 },
 {
 "first": "Patricia",
-"last": "Ballamingie",
-"name": "Patricia Ballamingie",
+"last": "Ballamingie*",
+"name": "Patricia Ballamingie*",
 "title": "Professor",
 "units": [
 "Political Economy"

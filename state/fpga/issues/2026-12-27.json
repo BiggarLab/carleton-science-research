@@ -1,0 +1,56 @@
+{
+ "issue": 7,
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "lead": "This week's two publications both come from the Norman Paterson School of International Affairs (NPSIA) and both appear in the Canadian Tax Journal's Policy Forum on defence spending. Dane Rowlands looks at how past defence spending changes were financed, and Philippe Lagasse assesses where a larger defence budget is likely to go and how it might be paid for. There are no cross-unit collaborations this week, though the two pieces complement each other.",
+ "units": [
+  {
+   "unit": "International Affairs (NPSIA)",
+   "items": [
+    {
+     "id": "W7253944880",
+     "who": [
+      [
+       "Dane Rowlands",
+       "International Affairs (NPSIA)"
+      ]
+     ],
+     "who_note": "",
+     "title": "Policy Forum: Financing Defence Spending in Canada—Historical Evidence and Prospects",
+     "url": "https://doi.org/10.32721/ctj.2026.74.4.pf.rowlands",
+     "venue": "Canadian Tax Journal/Revue fiscale canadienne",
+     "date": "2026-12-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This article reviews how Canada's federal budget has accommodated defence spending in the past, using expenditure correlations and past cases of large defence spending changes. It finds that governments have mainly used deficit financing in the short term, and that the overall pattern depends on the international security environment and the government's fiscal position."
+    },
+    {
+     "id": "W7254007948",
+     "who": [
+      [
+       "Philippe Lagasse",
+       "International Affairs (NPSIA)"
+      ]
+     ],
+     "who_note": "",
+     "title": "Policy Forum: Where Is All That Money Going To Go? An Assessment of Canada's Defence Spending Plans",
+     "url": "https://doi.org/10.32721/ctj.2026.74.4.pf.lagasse",
+     "venue": "Canadian Tax Journal/Revue fiscale canadienne",
+     "date": "2026-12-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This article assesses where Canada is likely to spend a much larger defence budget, drawing on past practice, recent strategies and what the government has announced so far. It also examines the uncertainties around the government's spending ambitions and how Ottawa plans to pay for the buildup."
+    }
+   ]
+  }
+ ],
+ "brand": {
+  "title": "New from Carleton FPGA",
+  "page_title": "FPGA Weekly Digest",
+  "empty": "No new Faculty of Public and Global Affairs outputs were indexed this week.",
+  "dash_label": "Open the university dashboard",
+  "foot": "Summaries were written by Claude from each paper's abstract, so check the paper before quoting. Outputs are matched to the Faculty list using OpenAlex, which can miss outputs (books, chapters, law reviews and reports especially) or lag a few weeks behind publication."
+ }
+}
