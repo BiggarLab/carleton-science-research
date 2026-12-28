@@ -1,0 +1,220 @@
+{
+ "issue": 13,
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "lead": "Carleton Science had seven new publications this week. Mathematics & Statistics had three (network resource allocation, cipher design theory, and statistical methods for missing data), Neuroscience had two, both from Amedeo D'Angiulli, and Biochemistry and Biology had one each. The Biochemistry paper looks at microplastic effects on wastewater sludge digestion, and the Biology paper looks at crowding in farmed house crickets. All author lists are within a single unit, so none of this week's papers show cross-unit collaboration among Carleton authors. The cricket paper (Research Square) and the network optimization paper (arXiv) appear on preprint servers.",
+ "units": [
+  {
+   "unit": "Biochemistry",
+   "items": [
+    {
+     "id": "W7253899021",
+     "who": [
+      [
+       "William Willmore",
+       "Biochemistry"
+      ]
+     ],
+     "who_note": "",
+     "title": "Microfiber‐induced methane suppression in mesophilic anaerobic digestion: Comparative effects of polyamide 6 and polyethylene terephthalate",
+     "url": "https://doi.org/10.1002/jeq2.70361",
+     "venue": "Journal of Environmental Quality",
+     "date": "2026-11-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This study tested how two common microplastic fibres, polyamide 6 and PET, affect the anaerobic digestion of wastewater sludge at three concentrations. Methane production fell by 9.6% to 17% and oxidative stress and microbial communities shifted, with concentration the main driver of methane loss, so the authors call for concentration-based mitigation in digesters."
+    }
+   ]
+  },
+  {
+   "unit": "Mathematics & Statistics",
+   "items": [
+    {
+     "id": "W7253938499",
+     "who": [
+      [
+       "Daniel Panario",
+       "Mathematics & Statistics"
+      ]
+     ],
+     "who_note": "",
+     "title": "Mixing of Linearly Extended Round Functions",
+     "url": "https://doi.org/10.46586/tosc.a3wahe8nm2-x",
+     "venue": "IACR Transactions on Symmetric Cryptology",
+     "date": "2026-12-22",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This mathematics paper develops a theory of how thoroughly a general type of cipher round function mixes its input, covering Feistel, Lai-Massey and partial substitution-permutation designs. It drops a restrictive assumption from earlier work and shows that mixing depends on a property of a linear system (controllability), and it gives an exact test for when the round function is invertible."
+    },
+    {
+     "id": "W7254196351",
+     "who": [
+      [
+       "Sanjoy Sinha",
+       "Mathematics & Statistics"
+      ]
+     ],
+     "who_note": "",
+     "title": "Constrained inference for longitudinal data with nonignorable missing responses",
+     "url": "https://doi.org/10.1002/cjs.70109",
+     "venue": "Canadian Journal of Statistics",
+     "date": "2026-12-22",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This article presents a statistical method for repeated-measures data where missing responses may depend on the unobserved values themselves, while also building in known restrictions such as ordered effects. In simulations it reduced bias and error compared with constrained methods that ignore the missingness, and applied to the Health and Retirement Study it found ordered age effects on healthcare use."
+    }
+   ]
+  },
+  {
+   "unit": "Neuroscience",
+   "items": [
+    {
+     "id": "W7254281117",
+     "who": [
+      [
+       "Amedeo D'Angiulli",
+       "Neuroscience"
+      ]
+     ],
+     "who_note": "",
+     "title": "Temporal persistence of cortical activity increases during memory encoding: a validated source-space analysis of criticality-related EEG measures",
+     "url": "https://doi.org/10.3389/fncom.2026.1986869",
+     "venue": "Frontiers in Computational Neuroscience",
+     "date": "2026-12-24",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "Researchers analysed EEG recordings from 15 adults at rest and while memorizing shapes and words, and tested whether the measures used hold up after estimating activity at the brain's surface. Temporal persistence of cortical activity was higher during memory encoding than at rest, an effect seen across most cortical regions and in an independent open dataset of 60 people, consistent with a shift toward criticality."
+    },
+    {
+     "id": "W7254786770",
+     "who": [
+      [
+       "Amedeo D'Angiulli",
+       "Neuroscience"
+      ]
+     ],
+     "who_note": "",
+     "title": "Template-Dependent Acceptance Constraints Alter Representational Growth in a Coherence-Driven Self-Organizing Neural System",
+     "url": "https://doi.org/10.1016/j.neunet.2026.110065",
+     "venue": "Neural Networks",
+     "date": "2026-12-01",
+     "oa": true,
+     "big": false,
+     "cross": false,
+     "summary": "This computational study modified a standard self-organizing neural network (ART1) by adding a rule that weighs coherence against template density when deciding whether to update an existing category. The change increased the number of categories formed rather than restraining it, and template density did not work as a cost signal, so the authors conclude that a genuine cost measure is still needed."
+    }
+   ]
+  }
+ ],
+ "innovation": {
+  "opportunities": [],
+  "near_misses": [
+   {
+    "id": "W7253899021",
+    "title": "Microfiber-induced methane suppression in mesophilic anaerobic digestion: Comparative effects of polyamide 6 and polyethylene terephthalate",
+    "why": "evidence: Lab-scale batch digestion tests on one sludge type. No method, tool or plant data reported",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Municipal wastewater utilities and biogas operators already spend on digester performance and methane yield."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Anaergia (Burlington, ON) sells anaerobic digestion for wastewater plants and announced a contract in April 2026."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "Choran is first author and Örmeci is last author, both Carleton."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Lab-scale batch digestion tests on one sludge type. No method, tool or plant data reported."
+     }
+    },
+    "would_change": "Pilot-scale or full-plant digester data, or a Carleton microfibre removal method with performance data."
+   },
+   {
+    "id": "W7254334373",
+    "title": "The effects of early-life stage crowding on Acheta domesticus yield, gene expression, and viral load",
+    "why": "evidence: Small container trials over 14 days. RNA-seq on two densities. No commercial-scale rearing data",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Commercial cricket producers already sell cricket protein for food and feed and set stocking density."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Entomo Farms (Norwood, ON) currently raises and processes crickets. Aspire Food Group is in receivership and excluded."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "McColville is first author and MacMillan is last author, both Carleton."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Small container trials over 14 days. RNA-seq on two densities. No commercial-scale rearing data."
+     }
+    },
+    "would_change": "Density trials on a commercial farm or with a company partner, showing yield gains."
+   },
+   {
+    "id": "W7253948857",
+    "title": "Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints",
+    "why": "evidence: Tested only in numerical simulations with synthetic requests. No real traffic traces or deployment",
+    "checks": {
+     "market": {
+      "pass": true,
+      "note": "Mobile network operators and cloud providers already pay for server and bandwidth reservation software."
+     },
+     "partner": {
+      "pass": true,
+      "note": "Ericsson runs its largest North American R&D site in Ottawa, focused on AI-driven network management."
+     },
+     "carleton_role": {
+      "pass": true,
+      "note": "Sid-Ali is first author and Shaikhet is last author, both Carleton."
+     },
+     "evidence": {
+      "pass": false,
+      "note": "Tested only in numerical simulations with synthetic requests. No real traffic traces or deployment."
+     }
+    },
+    "would_change": "Tests on real network traces, or a company-supplied dataset showing cost savings."
+   }
+  ],
+  "skipped": [
+   {
+    "id": "W7253938499",
+    "reason": "pure cryptography theory"
+   },
+   {
+    "id": "W7254196351",
+    "reason": "statistical theory, no product angle"
+   },
+   {
+    "id": "W7254281117",
+    "reason": "basic neuroscience, no product angle"
+   },
+   {
+    "id": "W7254786770",
+    "reason": "computational theory with a negative result"
+   }
+  ],
+  "screened": "",
+  "counts": {
+   "papers": 7,
+   "large_collaborations": 0,
+   "screened": 3,
+   "skipped": 4
+  }
+ },
+ "also_title": "Preprints",
+ "also": [
+  "Heath MacMillan, Sue Bertram (Biology): The effects of early-life stage crowding on Acheta domesticus yield, gene expression, and viral load. Research Square, 2026-12-24.",
+  "Gennady Shaikhet, Yiqiang Zhao (Mathematics & Statistics): Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints. arXiv, 2026-12-20."
+ ]
+}

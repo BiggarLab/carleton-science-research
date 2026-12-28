@@ -241,5 +241,23 @@
   "outcome": "near miss",
   "title": "LC–ESI-MS/MS Characterization of Phenolic Profile, Anti-Acetylcholinesterase and Antiproliferative Effect of the Methanolic Almond (Prunus amygdalus) Extract",
   "why": "market: No product category is named. The abstract reports only in vitro and in silico activity; partner: No company is named in the paper, and none was verified for this extract; Carleton's role: Farah Hosseinian is fifth of six authors. Tunis holds first and last; evidence: In vitro and in silico only, and the antiproliferative effect was weak"
+ },
+ "W7253899021": {
+  "week_end": "2026-12-27",
+  "outcome": "near miss",
+  "title": "Microfiber-induced methane suppression in mesophilic anaerobic digestion: Comparative effects of polyamide 6 and polyethylene terephthalate",
+  "why": "evidence: Lab-scale batch digestion tests on one sludge type. No method, tool or plant data reported"
+ },
+ "W7254334373": {
+  "week_end": "2026-12-27",
+  "outcome": "near miss",
+  "title": "The effects of early-life stage crowding on Acheta domesticus yield, gene expression, and viral load",
+  "why": "evidence: Small container trials over 14 days. RNA-seq on two densities. No commercial-scale rearing data"
+ },
+ "W7253948857": {
+  "week_end": "2026-12-27",
+  "outcome": "near miss",
+  "title": "Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints",
+  "why": "evidence: Tested only in numerical simulations with synthetic requests. No real traffic traces or deployment"
  }
 }
